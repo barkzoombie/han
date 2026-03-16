@@ -1,0 +1,63 @@
+{
+  "question": [
+    {
+      "modality": "text",
+      "content": "For the steam-injected gas turbine cycle shown, with T1=T1p=T0=295 K, p1=p1p=p0=0.1 MPa, pressure ratio pi=12, T4=T4p=1500 K, p3p=2 MPa, t3p=450 C, and steam injection ratio D=0.15, compute the thermal efficiency assuming reversible compression/expansion and gas properties close to air. Answer format: output exactly one decimal fraction with four digits after the decimal point (for example 0.5453), no percent sign, no fraction, no sentence, no chained equalities."
+    },
+    {
+      "modality": "image",
+      "content": "input.png"
+    }
+  ],
+  "solution": {
+    "step_1": {
+      "modality": "text",
+      "content": "Compute cycle net work and heat input using the provided thermodynamic property relations.",
+      "key_point": "Use only the key values/regions needed for the requested output."
+    },
+    "step_2": {
+      "modality": "image",
+      "content": "panel_1.png",
+      "important_bbox": [
+        {
+          "bbox": [
+            0.051,
+            0.439,
+            0.568,
+            0.561
+          ],
+          "weight": 1.0
+        }
+      ]
+    },
+    "step_3": {
+      "modality": "text",
+      "content": "Analyze panel 1 of 2 and record the intermediate relation needed before moving to the next panel.",
+      "key_point": "Panel 1 provides an intermediate step, not the final result."
+    },
+    "step_4": {
+      "modality": "image",
+      "content": "panel_2.png",
+      "important_bbox": [
+        {
+          "bbox": [
+            0.277,
+            0.107,
+            0.567,
+            0.567
+          ],
+          "weight": 1.0
+        }
+      ]
+    },
+    "step_5": {
+      "modality": "text",
+      "content": "Evaluate efficiency as eta = W_net / Q_in and format as a decimal fraction.",
+      "key_point": "Return one canonical numeric/expression answer in the exact required format."
+    }
+  },
+  "final_answer": {
+    "modality": "text",
+    "answer": "0.5453"
+  }
+}

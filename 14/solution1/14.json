@@ -1,0 +1,63 @@
+{
+  "question": [
+    {
+      "modality": "text",
+      "content": "For the FET amplifier in the figure, use the transfer characteristic to find Q point and then compute Au, Ri, and Ro. Answer format: output exactly six values as UGSQ_V,IDQ_mA,UDSQ_V,Au,Ri,Ro_kOhm; use INF for infinity; no unit text, no percent sign, no fraction, no sentence, no chained equalities."
+    },
+    {
+      "modality": "image",
+      "content": "input.png"
+    }
+  ],
+  "solution": {
+    "step_1": {
+      "modality": "text",
+      "content": "Read IDQ from transfer curve at the given gate-source bias and compute UDSQ from load relation.",
+      "key_point": "Use only the key values/regions needed for the requested output."
+    },
+    "step_2": {
+      "modality": "image",
+      "content": "panel_1.png",
+      "important_bbox": [
+        {
+          "bbox": [
+            0.164,
+            0.388,
+            0.567,
+            0.567
+          ],
+          "weight": 1.0
+        }
+      ]
+    },
+    "step_3": {
+      "modality": "text",
+      "content": "Analyze panel 1 of 2 and record the intermediate relation needed before moving to the next panel.",
+      "key_point": "Panel 1 provides an intermediate step, not the final result."
+    },
+    "step_4": {
+      "modality": "image",
+      "content": "panel_2.png",
+      "important_bbox": [
+        {
+          "bbox": [
+            0.161,
+            0.381,
+            0.569,
+            0.566
+          ],
+          "weight": 1.0
+        }
+      ]
+    },
+    "step_5": {
+      "modality": "text",
+      "content": "Compute gm and then Au, Ri, Ro; output with INF where applicable.",
+      "key_point": "Return one canonical numeric/expression answer in the exact required format."
+    }
+  },
+  "final_answer": {
+    "modality": "text",
+    "answer": "3.00,1.00,8.00,-20.00,INF,10.00"
+  }
+}

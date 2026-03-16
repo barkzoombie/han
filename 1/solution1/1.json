@@ -1,0 +1,52 @@
+{
+  "question": [
+    {
+      "modality": "text",
+      "content": "The plot shows ln(S) versus 1/T for sodium iodate monohydrate (NaIO3-H2O) with linear fit y = 6.266 - 2088x. Use the van't Hoff form ln(S) = -DeltaH_over_R * (1/T) + constant to compute the standard dissolution enthalpy DeltaH. Answer format: output exactly one number with two decimal places in kJ/mol, no unit text, no percent sign, no fraction, no sentence, no chained equalities."
+    },
+    {
+      "modality": "image",
+      "content": "input.png"
+    }
+  ],
+  "solution": {
+    "step_1": {
+      "modality": "text",
+      "content": "Read the slope from the fitted line and map it to -DeltaH_over_R.",
+      "key_point": "Use only the key values/regions needed for the requested output."
+    },
+    "step_2": {
+      "modality": "image",
+      "content": "input.png",
+      "important_bbox": [
+        {
+          "bbox": [
+            0.41,
+            0.16,
+            0.37,
+            0.11
+          ],
+          "weight": 0.6
+        },
+        {
+          "bbox": [
+            0.3,
+            0.3,
+            0.22,
+            0.3
+          ],
+          "weight": 0.4
+        }
+      ]
+    },
+    "step_3": {
+      "modality": "text",
+      "content": "Compute DeltaH = 2088 * R and format to two decimals.",
+      "key_point": "Return one canonical numeric/expression answer in the exact required format."
+    }
+  },
+  "final_answer": {
+    "modality": "text",
+    "answer": "17.36"
+  }
+}

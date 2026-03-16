@@ -1,0 +1,63 @@
+{
+  "question": [
+    {
+      "modality": "text",
+      "content": "Nitrogen at 25 C and 100 kPa is reversibly adiabatically compressed to 15000 kPa. Compute the final temperature using the provided real-gas model relations. Answer format: output exactly one number with no decimals, no unit text, no percent sign, no fraction, no sentence, no chained equalities."
+    },
+    {
+      "modality": "image",
+      "content": "input.png"
+    }
+  ],
+  "solution": {
+    "step_1": {
+      "modality": "text",
+      "content": "Apply entropy-balance equation for reversible adiabatic compression with the given Cp(T) and state equation form.",
+      "key_point": "Use only the key values/regions needed for the requested output."
+    },
+    "step_2": {
+      "modality": "image",
+      "content": "panel_1.png",
+      "important_bbox": [
+        {
+          "bbox": [
+            0.16,
+            0.433,
+            0.568,
+            0.567
+          ],
+          "weight": 1.0
+        }
+      ]
+    },
+    "step_3": {
+      "modality": "text",
+      "content": "Analyze panel 1 of 2 and record the intermediate relation needed before moving to the next panel.",
+      "key_point": "Panel 1 provides an intermediate step, not the final result."
+    },
+    "step_4": {
+      "modality": "image",
+      "content": "panel_2.png",
+      "important_bbox": [
+        {
+          "bbox": [
+            0.222,
+            0.433,
+            0.567,
+            0.567
+          ],
+          "weight": 1.0
+        }
+      ]
+    },
+    "step_5": {
+      "modality": "text",
+      "content": "Solve the resulting nonlinear equation for final temperature.",
+      "key_point": "Return one canonical numeric/expression answer in the exact required format."
+    }
+  },
+  "final_answer": {
+    "modality": "text",
+    "answer": "1163"
+  }
+}

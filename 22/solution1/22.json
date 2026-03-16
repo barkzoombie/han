@@ -1,0 +1,52 @@
+{
+  "question": [
+    {
+      "modality": "text",
+      "content": "For the symmetric differential circuit in the figure with beta=100 and rbb=100 ohm, compute IEQ at midpoint slider position, and dynamic parameters Ad and Ri. Answer format: output exactly three numbers as IEQ_mA,Ad,Ri_kOhm; no unit text, no percent sign, no fraction, no sentence, no chained equalities."
+    },
+    {
+      "modality": "image",
+      "content": "input.png"
+    }
+  ],
+  "solution": {
+    "step_1": {
+      "modality": "text",
+      "content": "Solve the DC emitter-current equation at midpoint slider setting.",
+      "key_point": "Use only the key values/regions needed for the requested output."
+    },
+    "step_2": {
+      "modality": "image",
+      "content": "input.png",
+      "important_bbox": [
+        {
+          "bbox": [
+            0.31,
+            0.13,
+            0.39,
+            0.36
+          ],
+          "weight": 0.7
+        },
+        {
+          "bbox": [
+            0.45,
+            0.46,
+            0.12,
+            0.18
+          ],
+          "weight": 0.3
+        }
+      ]
+    },
+    "step_3": {
+      "modality": "text",
+      "content": "Compute rbe, then evaluate Ad and Ri.",
+      "key_point": "Return one canonical numeric/expression answer in the exact required format."
+    }
+  },
+  "final_answer": {
+    "modality": "text",
+    "answer": "0.517,-98.0,20.5"
+  }
+}

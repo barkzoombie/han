@@ -1,0 +1,83 @@
+{
+  "question": [
+    {
+      "modality": "text",
+      "content": "Correct the three common-source FET circuits in the figure so each can amplify a sinusoidal input. Answer format: output exactly one expression with three semicolon-separated edits as a:<edit>;b:<edit>;c:<edit> using lowercase tokens and underscores only, no sentence."
+    },
+    {
+      "modality": "image",
+      "content": "input.png"
+    }
+  ],
+  "solution": {
+    "step_1": {
+      "modality": "text",
+      "content": "Identify the biasing and load-path mistakes in each subcircuit (a), (b), and (c).",
+      "key_point": "Use only the key values/regions needed for the requested output."
+    },
+    "step_2": {
+      "modality": "image",
+      "content": "panel_1.png",
+      "important_bbox": [
+        {
+          "bbox": [
+            0.333,
+            0.38,
+            0.568,
+            0.568
+          ],
+          "weight": 1.0
+        }
+      ]
+    },
+    "step_3": {
+      "modality": "text",
+      "content": "Analyze panel 1 of 3 and record the intermediate relation needed before moving to the next panel.",
+      "key_point": "Panel 1 provides an intermediate step, not the final result."
+    },
+    "step_4": {
+      "modality": "image",
+      "content": "panel_2.png",
+      "important_bbox": [
+        {
+          "bbox": [
+            0.166,
+            0.38,
+            0.565,
+            0.568
+          ],
+          "weight": 1.0
+        }
+      ]
+    },
+    "step_5": {
+      "modality": "text",
+      "content": "Analyze panel 2 of 3 and record the intermediate relation needed before moving to the next panel.",
+      "key_point": "Panel 2 provides an intermediate step, not the final result."
+    },
+    "step_6": {
+      "modality": "image",
+      "content": "panel_3.png",
+      "important_bbox": [
+        {
+          "bbox": [
+            0.161,
+            0.379,
+            0.566,
+            0.566
+          ],
+          "weight": 1.0
+        }
+      ]
+    },
+    "step_7": {
+      "modality": "text",
+      "content": "Provide minimal edit rules that restore valid common-source amplification.",
+      "key_point": "Return one canonical numeric/expression answer in the exact required format."
+    }
+  },
+  "final_answer": {
+    "modality": "text",
+    "answer": "a:add_source_resistor;b:add_drain_resistor_and_input_coupling_capacitor;c:use_negative_VGS_and_negative_VDD"
+  }
+}

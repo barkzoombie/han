@@ -1,0 +1,52 @@
+{
+  "question": [
+    {
+      "modality": "text",
+      "content": "For the quasi-static process A->B on the p-V diagram, express work, internal-energy increment, and heat absorption using diagram areas only. Answer format: output exactly one expression as W_AB=<area>;DeltaU_AB=<area>;Q_AB=<area> with ASCII symbols only, no sentence, no chained equalities."
+    },
+    {
+      "modality": "image",
+      "content": "input.png"
+    }
+  ],
+  "solution": {
+    "step_1": {
+      "modality": "text",
+      "content": "Introduce auxiliary isothermal and adiabatic reference curves and identify area regions.",
+      "key_point": "Use only the key values/regions needed for the requested output."
+    },
+    "step_2": {
+      "modality": "image",
+      "content": "input.png",
+      "important_bbox": [
+        {
+          "bbox": [
+            0.3,
+            0.16,
+            0.42,
+            0.36
+          ],
+          "weight": 0.7
+        },
+        {
+          "bbox": [
+            0.3,
+            0.62,
+            0.42,
+            0.18
+          ],
+          "weight": 0.3
+        }
+      ]
+    },
+    "step_3": {
+      "modality": "text",
+      "content": "Map each thermodynamic quantity to the corresponding signed area expression.",
+      "key_point": "Return one canonical numeric/expression answer in the exact required format."
+    }
+  },
+  "final_answer": {
+    "modality": "text",
+    "answer": "W_AB=A_ABGEA;DeltaU_AB=-A_CBGFC;Q_AB=A_ABGEA-A_CBGFC"
+  }
+}

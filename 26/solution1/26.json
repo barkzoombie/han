@@ -1,0 +1,52 @@
+{
+  "question": [
+    {
+      "modality": "text",
+      "content": "On the T-s diagram, express the technical work for reversible process a->b of an ideal gas using geometric area. Answer format: output exactly one expression in the form wi=<area_expression> with ASCII symbols only, no sentence, no chained equalities."
+    },
+    {
+      "modality": "image",
+      "content": "input.png"
+    }
+  ],
+  "solution": {
+    "step_1": {
+      "modality": "text",
+      "content": "Use first-law decomposition with an auxiliary constant-pressure path through point c.",
+      "key_point": "Use only the key values/regions needed for the requested output."
+    },
+    "step_2": {
+      "modality": "image",
+      "content": "input.png",
+      "important_bbox": [
+        {
+          "bbox": [
+            0.34,
+            0.22,
+            0.26,
+            0.3
+          ],
+          "weight": 0.55
+        },
+        {
+          "bbox": [
+            0.34,
+            0.54,
+            0.26,
+            0.3
+          ],
+          "weight": 0.45
+        }
+      ]
+    },
+    "step_3": {
+      "modality": "text",
+      "content": "Combine heat-area and enthalpy-area terms into one technical-work area expression.",
+      "key_point": "Return one canonical numeric/expression answer in the exact required format."
+    }
+  },
+  "final_answer": {
+    "modality": "text",
+    "answer": "wi=A_abdefca"
+  }
+}
